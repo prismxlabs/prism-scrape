@@ -1,0 +1,19 @@
+{"data": [
+  {"symbol": "ALPHA", "sm_name": "Alpha Industries Limited", "sm_isin": "INE000A01011", "seq_id": "100001",
+   "desc": "Bagging/Receiving of orders/contracts", "attchmntText": "Alpha has received an order worth Rs 120 crore.",
+   "an_dt": "02-Jan-2027 18:05:11", "sort_date": "2027-01-02 18:05:11",
+   "attchmntFile": "https://nsearchives.nseindia.com/corporate/ALPHA_02012027180511.pdf"},
+  {"symbol": "ALPHA", "sm_name": "Alpha Industries Limited", "sm_isin": "INE000A01011", "seq_id": "100001",
+   "desc": "Bagging/Receiving of orders/contracts", "attchmntText": "Alpha has received an order worth Rs 120 crore.",
+   "an_dt": "02-Jan-2027 18:05:11", "sort_date": "2027-01-02 18:05:11",
+   "attchmntFile": "https://nsearchives.nseindia.com/corporate/ALPHA_02012027180511.pdf"},
+  {"symbol": "BETA", "sm_name": "Beta Finance Limited", "sm_isin": "INE000B01014", "seq_id": "100002",
+   "desc": "Credit Rating", "attchmntText": "CRISIL has reaffirmed the rating of Beta Finance.",
+   "an_dt": "03-Jan-2027 10:12:00", "sort_date": "2027-01-03 10:12:00", "attchmntFile": ""},
+  {"symbol": "SMEONE", "sm_name": "SME One Limited", "sm_isin": "INE000S01011", "seq_id": "100003",
+   "desc": "Outcome of Board Meeting", "attchmntText": "Board approved results.",
+   "an_dt": "03-Jan-2027 11:00:00", "sort_date": "2027-01-03 11:00:00", "attchmntFile": ""},
+  {"symbol": "ALPHA", "sm_name": "Alpha Industries Limited", "sm_isin": "INE000A01011", "seq_id": "099990",
+   "desc": "Outcome of Board Meeting", "attchmntText": "Filed on the snapshot date.",
+   "an_dt": "31-Dec-2026 17:00:00", "sort_date": "2026-12-31 17:00:00", "attchmntFile": ""}
+]}
